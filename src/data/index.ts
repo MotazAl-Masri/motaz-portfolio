@@ -177,7 +177,7 @@ export const PROFILE: Profile = {
 export const CV: CvFile = {
   label: "Download CV",
   href: "/Motaz_AlMasri_CV.pdf",
-  fileName: "Motaz-Al-Masri-CV.pdf",
+  fileName: "Motaz_AlMasri_CV.pdf",
 };
 
 /* -------------------------------------------------------------------------- */
